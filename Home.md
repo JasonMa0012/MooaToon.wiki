@@ -12,7 +12,7 @@
 
 返回Github, 前往Your Organizations, 接受Epic的邀请加入组织.
 
-![image-20221212004135659](C:\Users\wenrui.ma\AppData\Roaming\Typora\typora-user-images\image-20221212004135659.png)![image-20221212004144195](C:\Users\wenrui.ma\AppData\Roaming\Typora\typora-user-images\image-20221212004144195.png)
+![image-20221212004135659](Home.assets/image-20221212004135659.png)![image-20221212004144195](Home.assets/image-20221212004144195.png)
 
 ## 安装Git和Visual Studio
 
