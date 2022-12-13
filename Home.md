@@ -1,10 +1,12 @@
-# 安装
+# 安装MooaToon
 
 目前需要手动安装, 之后会开发一个自动安装工具.
 
 根据你的网速和CPU, 整个安装过程可能需要5~10个小时, 请稍安勿躁, 如果过程中有无法解决的问题可以提交[Issues](https://github.com/JasonMa0012/MooaToon/issues/new).
 
-## 关联账号
+## - 普通用户
+
+### 关联账号
 
 在开始之前, 你需要一个**[Epic账号](https://www.unrealengine.com/)**和**[Github账号](https://github.com/)**, 如果没有请前往注册.
 
@@ -14,56 +16,30 @@
 
 ![image-20221212004135659](Home.assets/image-20221212004135659.png)![image-20221212004144195](Home.assets/image-20221212004144195.png)
 
-## 安装Git和Visual Studio
+### 下载MooaToon引导仓库
 
 [下载](https://github.com/JasonMa0012/MooaToon)此仓库的Zip, 解压到你认为合适的位置, 强烈建议至少保留100~200GB的SSD硬盘空间.
 
-- 执行`InstallTools/Git-2.38.1-64-bit.exe`以默认设置安装Git.
+然后可以开始安装过程.
 
-- 执行`InstallTools/VisualStudioSetup.exe`安装VS2022, 安装设置如下:
+### 使用工具自动安装
 
-![image-20221212003344018](Home.assets/image-20221212003344018.png)
+依次执行:
 
-- .Net桌面开发
-- C++桌面开发
-- 通用Windows开发
-- C++游戏开发
+- `_1_1_Install_Git.bat`以默认设置安装Git
+- `_1_2_Install_VisualStudio.bat`以默认设置安装VS2022
+- 保存你的工作内容
+- `_1_3_Restart_Computer.bat`重启电脑
+- `_2_0_Install_And_Run_MooaToon.bat`按照提示输入Github账号密码, 等待下载和编译完成, 这可能需要5到10小时
+- 完成后, 工程将自动给打开
 
-在`语言包`中选择**English**, 以默认位置安装.
-
-## 克隆仓库
-
-回到MooaToon安装目录:
-
-- 执行`_MooaToon_Engine_Install.bat`, 根据提示输入Github账号, 拉取引擎源码.
-
-如果Github下载速度过低, 可以先用全局代理解决, 之后会完善相关工具.
+#### 可能遇到的问题
 
 
 
-## 编译引擎
+### 检查项目
 
-脚本执行完毕后, 进入`\MooaToon-Engine`, 如果找不到`UE5.sln`则:
-
-- 执行`Setup.bat`更新Git依赖
-- 执行`GenerateProjectFiles.bat`生成项目文件
-
-现在`UE5.sln`应该已经生成, 继续执行以下步骤:
-
-- 双击或右键使用VS2022打开`UE5.sln`
-- 设置UE5为启动项目, 运行本地Windows调试器<img src="Home.assets/image-20221212013257361.png" alt="image-20221212013257361" style="zoom:50%;" />![image-20221212013321549](Home.assets/image-20221212013321549.png)
-
-这可能需要数个小时, 在此期间请:
-
-- 执行`_MooaToon_Project_Install.bat`下载项目文件
-
-
-
-## 启动项目
-
-编译完成后将打开UE5的项目选择器, 请选择你的`\MooaToon-Project`所在的目录
-
-启动项目后, 你应该看到类似以下界面:
+启动项目后, 请耐心等待Shader编译完成, 随后你应该看到类似以下界面:
 
 ![image-20221212014623216](Home.assets/image-20221212014623216.png)
 
@@ -71,7 +47,13 @@
 
 ![image-20221212015220026](Home.assets/image-20221212015220026.png)
 
+## - 开发者用户
 
+如何从源码编译引擎: https://docs.unrealengine.com/5.1/zh-CN/building-unreal-engine-from-source/
+
+前往: https://github.com/Jason-Ma-0012/MooaToon-Engine
+
+拉取`5.1`分支以编译引擎, 拉取`5.1_MooaToonProject`分支以启动项目, Enjoy it.
 
 ## (可选)安装Ultra Dynamic Sky
 
