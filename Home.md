@@ -10,9 +10,10 @@
 
 在开始之前, 你需要一个**[Epic账号](https://www.unrealengine.com/)**和**[Github账号](https://github.com/)**, 如果没有请前往注册.
 
-然后前往该[链接](https://www.unrealengine.com/zh-CN/blog/updated-authentication-process-for-connecting-epic-github-accounts), 按照文中指示将Github账号关联到Epic账号.
+1. 然后前往该[链接](https://www.unrealengine.com/zh-CN/blog/updated-authentication-process-for-connecting-epic-github-accounts), 按照文中指示将Github账号关联到Epic账号.
 
-返回Github, 前往Your Organizations, 接受Epic的邀请加入组织.
+2. 返回Github, 前往Your Organizations, 接受Epic的邀请加入组织.
+
 
 ![image-20221212004135659](Home.assets/image-20221212004135659.png)![image-20221212004144195](Home.assets/image-20221212004144195.png)
 
@@ -26,14 +27,38 @@
 
 依次执行:
 
-- `_1_1_Install_Git.bat`以默认设置安装Git
-- `_1_2_Install_VisualStudio.bat`以默认设置安装VS2022
-- 保存你的工作内容
-- `_1_3_Restart_Computer.bat`重启电脑
-- `_2_0_Install_And_Run_MooaToon.bat`按照提示输入Github账号密码, 等待下载和编译完成, 这可能需要5到10小时
-- 完成后, 工程将自动给打开
+1. `_1_1_Install_Git.bat`以默认设置安装Git
+2. `_1_2_Install_VisualStudio.bat`以默认设置安装VS2022
+3. 保存你的工作内容
+4. `_1_3_Restart_Computer.bat`重启电脑
+5. `_2_0_Install_And_Run_MooaToon.bat`按照提示输入Github账号密码, 等待下载和编译完成, 这可能需要5到10小时
+6. 完成后, 工程将自动给打开
 
 #### 可能遇到的问题
+
+##### 网络问题
+
+###### 手动设置Git代理
+
+最常见的是网络问题, 推荐手动为Git设置代理, `Win + R`输入以下命令(请将代理端口替换为你自己的代理端口):
+
+- Socks5: `git config --global http.proxy socks5://127.0.0.1:10808`
+- Http: `git config --global http.proxy http://127.0.0.1:10808`
+
+取消Git代理: `git config --global --unset http.proxy`
+
+###### 手动下载Zip
+
+您也可以选择不使用Git而是直接下载Zip, 这种方式下载可能更稳定, 并且可以使用迅雷加速下载, 但每次更新都需要手动下载整个引擎和项目.
+
+1. 你可以前往https://github.com/Jason-Ma-0012/MooaToon-Engine下载Zip:
+2. ![image-20221213162935558](Home.assets/image-20221213162935558.png)
+3. 如图所示, 左侧选择的`5.1`为引擎分支, 点击右侧绿色的Code > Download ZIP开始下载引擎.
+4. 完成后请切换到`5.1_MooaToonProject`分支下载项目.
+5. 下载完成后回到MooaToon主目录, 将引擎解压到`MooaToon\MooaToon-Engine`目录内
+6. 将工程解压到`MooaToon\MooaToon-Project`目录内
+7. 运行`_2_3_Setup_Unreal_Engine.bat`, 注意, 这仍需要从Epic的服务器下载大量文件, 这一步目前无法绕过
+8. 运行`_4_0_Build_And_Run_MooaToon.bat`
 
 
 
