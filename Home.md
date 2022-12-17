@@ -80,6 +80,12 @@
 
 ![image-20221212015220026](Home.assets/image-20221212015220026.png)
 
+### 获取更新
+
+你可以检查[MooaToon-Engine](https://github.com/Jason-Ma-0012/MooaToon-Engine)仓库得知是否有更新, 并通过`_3_0_Update_And_Run_MooaToon.bat`脚本获取更新.
+
+你也应该时常检查[引导仓库](https://github.com/JasonMa0012/MooaToon)的更新情况, 并通过`_3_3_Update_InstallTool.bat`脚本进行更新.
+
 ## - 开发者用户
 
 如何从源码编译引擎: https://docs.unrealengine.com/5.1/zh-CN/building-unreal-engine-from-source/
