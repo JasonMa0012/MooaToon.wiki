@@ -1,1 +1,1 @@
-https://www.yuque.com/jasonma0012/mooa-toon/getting-start
+https://www.yuque.com/jasonma0012/mooa-toon/getting-started
